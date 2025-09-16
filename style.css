@@ -1,0 +1,94 @@
+:root {
+    --primary-color: #0d6efd;
+    --positive-color: #198754;
+    --medium-color: #ffc107;
+    --negative-color: #dc3545;
+    --light-gray: #f8f9fa;
+    --star-color: #ffc107;
+    --star-inactive-color: #e9ecef;
+}
+
+body {
+    background-color: var(--light-gray);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+.table {
+    min-width: 1200px; /* Ensures horizontal scrolling on small screens */
+    vertical-align: middle;
+}
+
+.table th {
+    white-space: nowrap;
+}
+
+.table-responsive {
+    border-radius: 0.5rem;
+    border: 1px solid #dee2e6;
+}
+
+/* Overall Status Buttons */
+.status-buttons .btn {
+    padding: 0.25rem 0.5rem;
+    font-size: 0.8rem;
+    margin: 2px;
+}
+
+.status-buttons .btn-positive.active { background-color: var(--positive-color); border-color: var(--positive-color); color: white; }
+.status-buttons .btn-medium.active { background-color: var(--medium-color); border-color: var(--medium-color); color: #212529; }
+.status-buttons .btn-negative.active { background-color: var(--negative-color); border-color: var(--negative-color); color: white; }
+.status-buttons .btn-none.active { background-color: #6c757d; border-color: #6c757d; color: white; }
+
+/* Rating Container */
+.rating-container {
+    display: flex;
+    justify-content: center; /* Center buttons horizontally */
+    align-items: center;
+    gap: 0.5rem;
+    white-space: nowrap;
+}
+
+.rating-buttons .btn {
+    padding: 0.25rem 0.5rem;
+    font-size: 0.8rem;
+}
+
+.rating-buttons .btn.active i {
+    transform: scale(1.1);
+}
+
+.rating-buttons .btn-rating-positive.active { background-color: var(--positive-color); border-color: var(--positive-color); color: white; }
+.rating-buttons .btn-rating-negative.active { background-color: var(--negative-color); border-color: var(--negative-color); color: white; }
+
+.toggle-rating {
+    padding: 0.125rem 0.25rem;
+    font-size: 0.75rem;
+    line-height: 1;
+    min-width: 24px;
+}
+
+/* Editable Text Cell */
+.editable-text {
+    cursor: pointer;
+    display: inline-block;
+    min-width: 100px;
+    padding: 5px;
+    border-radius: 4px;
+    transition: background-color 0.2s;
+}
+
+.editable-text:hover {
+    background-color: #e9ecef;
+}
+
+/* Delete Button */
+.btn-delete {
+    color: #6c757d;
+    background: transparent;
+    border: none;
+    transition: color 0.2s ease-in-out;
+}
+
+.btn-delete:hover {
+    color: var(--negative-color);
+}
